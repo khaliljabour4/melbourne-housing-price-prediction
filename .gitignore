@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Raw dataset
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed dataset
+data/processed/*
+!data/processed/.gitkeep
